@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Como Funciona - IJH Investimentos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+  <link rel="stylesheet" href="ComoFUnciona.css">
+</head>
+<body>
+  <!-- Efeito de partículas circulares de fundo -->
+  <div class="floating-particles">
+    <div class="particle-circle circle-1"></div>
+    <div class="particle-circle circle-2"></div>
+    <div class="particle-circle circle-3"></div>
+    <div class="particle-circle circle-4"></div>
+    <div class="particle-circle circle-5"></div>
+    <div class="particle-circle circle-6"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="header">
+    <div class="header-container">
+      <div class="logo">
+        <img src="/Assets/Logo da IJH/Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="/HTML/index.html" class="nav-link-item">Início</a></li>
+          <li><a href="/HTML/SobreNos.html" class="nav-link-item">Sobre Nós</a></li>
+          <li><a href="/HTML/services.html" class="nav-link-item">Serviços</a></li>
+          <li><a href="/HTML/ComoFunciona.html" class="nav-link-item active">Como Funciona</a></li>
+          <li><a href="/HTML/SerPrestador.html" class="nav-link-item">Seja Prestador</a></li>
+          <li><a href="/HTML/contato.html" class="nav-link-item">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-close">
+      <i class="fas fa-times"></i>
+    </div>
+    <ul>
+      <li><a href="index.html" class="sidebar-link">Início</a></li>
+      <li><a href="SobreNos.html" class="sidebar-link">Sobre Nós</a></li>
+      <li><a href="#servicos" class="sidebar-link">Serviços</a></li>
+      <li><a href="#como-funciona" class="sidebar-link active">Como Funciona</a></li>
+      <li><a href="#planos" class="sidebar-link">Planos & Taxas</a></li>
+      <li><a href="#prestador" class="sidebar-link">Seja Prestador</a></li>
+      <li><a href="#contato" class="sidebar-link">Contato</a></li>
+    </ul>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <section class="how-hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Simplicidade que Conecta</h1>
+        <p class="hero-subtitle">Um processo intuitivo para clientes e prestadores de serviços</p>
+        <div class="hero-cta">
+          <a href="#cliente" class="btn btn-primary shine-effect">
+            <span class="btn-icon"><i class="fas fa-user"></i></span>
+            Sou Cliente
+          </a>
+          <a href="#prestador" class="btn btn-secondary shine-effect">
+            <span class="btn-icon"><i class="fas fa-user-tie"></i></span>
+            Sou Prestador
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="connection-visual">
+          <div class="visual-item client">
+            <div class="visual-icon">
+              <i class="fas fa-user"></i>
+            </div>
+            <span>Cliente</span>
+          </div>
+          
+          <div class="connection-animation">
+            <div class="connection-dots">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          
+          <div class="visual-item platform">
+            <div class="visual-icon">
+              <i class="fas fa-plug"></i>
+            </div>
+            <span>Plataforma IJH</span>
+          </div>
+          
+          <div class="connection-animation reverse">
+            <div class="connection-dots">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          
+          <div class="visual-item provider">
+            <div class="visual-icon">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <span>Prestador</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO PARA CLIENTES -->
+  <section id="cliente" class="process-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2>Para Clientes</h2>
+        <p>Contrate serviços de forma simples, segura e eficiente</p>
+      </div>
+
+      <div class="process-table">
+        <div class="table-header">
+          <div class="table-step">Passo</div>
+          <div class="table-process">Processo</div>
+          <div class="table-desc">Descrição</div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">1</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-edit"></i>
+            </div>
+            <h3>Solicitação do Serviço</h3>
+          </div>
+          <div class="table-desc">
+            <p>Descreva o serviço necessário através do nosso formulário intuitivo. Inclua detalhes, fotos e o prazo desejado.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">2</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <h3>Divulgação do Projeto</h3>
+          </div>
+          <div class="table-desc">
+            <p>Seu projeto é compartilhado com prestadores qualificados na sua região. Você recebe propostas em até 24h.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">3</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-clipboard-check"></i>
+            </div>
+            <h3>Seleção do Prestador</h3>
+          </div>
+          <div class="table-desc">
+            <p>Analise perfis, avaliações e propostas. Escolha o profissional ideal e formalize o acordo através da nossa plataforma.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">4</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-lock"></i>
+            </div>
+            <h3>Pagamento Seguro</h3>
+          </div>
+          <div class="table-desc">
+            <p>Realize o pagamento de 50% para iniciar o serviço. O valor fica protegido até a conclusão e sua aprovação.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">5</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Execução do Serviço</h3>
+          </div>
+          <div class="table-desc">
+            <p>Acompanhe o progresso em tempo real e comunique-se diretamente com o prestador através da plataforma.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">6</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Conclusão e Avaliação</h3>
+          </div>
+          <div class="table-desc">
+            <p>Após aprovar o serviço, libere o pagamento final e avalie a experiência. Sua opinião ajuda outros clientes!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO PARA PRESTADORES -->
+  <section id="prestador" class="process-section provider-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2>Para Prestadores</h2>
+        <p>Conquiste mais clientes e cresça seu negócio com a IJH</p>
+      </div>
+
+      <div class="process-table">
+        <div class="table-header">
+          <div class="table-step">Passo</div>
+          <div class="table-process">Processo</div>
+          <div class="table-desc">Descrição</div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">1</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-user-plus"></i>
+            </div>
+            <h3>Cadastro e Verificação</h3>
+          </div>
+          <div class="table-desc">
+            <p>Crie seu perfil com portfólio, especialidades e experiências. Nossa equipe verifica suas qualificações.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">2</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-bell"></i>
+            </div>
+            <h3>Receba Oportunidades</h3>
+          </div>
+          <div class="table-desc">
+            <p>Seja notificado sobre serviços compatíveis com suas habilidades и localização.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">3</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-paper-plane"></i>
+            </div>
+            <h3>Envie Propostas</h3>
+          </div>
+          <div class="table-desc">
+            <p>Analise os projetos e envie propostas detalhadas com valor, prazo e condições.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">4</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>Contratação</h3>
+          </div>
+          <div class="table-desc">
+            <p>Quando selecionado, formalize o acordo e receba 50% adiantado para iniciar o serviço.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">5</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <h3>Execute com Excelência</h3>
+          </div>
+          <div class="table-desc">
+            <p>Realize o serviço mantendo comunicação transparente com o cliente através da plataforma.</p>
+          </div>
+        </div>
+        
+        <div class="table-row">
+          <div class="table-step">
+            <div class="step-number">6</div>
+          </div>
+          <div class="table-process">
+            <div class="process-icon">
+              <i class="fas fa-money-bill-wave"></i>
+            </div>
+            <h3>Recebimento e Avaliação</h3>
+          </div>
+          <div class="table-desc">
+            <p>Após aprovação do cliente, receba os 50% restantes e construa sua reputação com avaliações positivas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANTAGENS PLATAFORMA -->
+  <section class="advantages-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2>Vantagens da Nossa Plataforma</h2>
+        <p>Porque escolher a IJH para seus serviços</p>
+      </div>
+
+      <div class="advantages-grid">
+        <div class="advantage-card">
+          <div class="advantage-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Segurança Garantida</h3>
+          <p>Transações protegidas, dados criptografados e mediação profissional em caso de conflitos.</p>
+        </div>
+        
+        <div class="advantage-card">
+          <div class="advantage-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>Economia de Tempo</h3>
+          <p>Conecte-se com profissionais qualificados em minutos, sem necessidade de múltiplas cotações.</p>
+        </div>
+        
+        <div class="advantage-card">
+          <div class="advantage-icon">
+            <i class="fas fa-wallet"></i>
+          </div>
+          <h3>Preços Justos</h3>
+          <p>Sem surpresas: valores transparentes e competitivos para clientes e remuneração justa para prestadores.</p>
+        </div>
+        
+        <div class="advantage-card">
+          <div class="advantage-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <h3>Qualidade Comprovada</h3>
+          <p>Sistema de avaliações e verificação de competências garante serviços de alta qualidade.</p>
+        </div>
+        
+        <div class="advantage-card">
+          <div class="advantage-icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3>Comunicação Direta</h3>
+          <p>Plataforma integrada de mensagens para acompanhamento contínuo do projeto.</p>
+        </div>
+        
+        <div class="advantage-card">
+          <div class="advantage-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Garantia IJH</h3>
+          <p>Proteção adicional para serviços realizados através da nossa plataforma.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES -->
+  <section class="faq-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2>Perguntas Frequentes</h2>
+        <p>Tire suas dúvidas sobre como funciona nossa plataforma</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Como me registro na plataforma?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>O registro é rápido e gratuito! Clientes podem criar uma conta em menos de 2 minutos. Prestadores precisam preencher um formulário mais detalhado com informações profissionais para verificação.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Quanto custa usar a plataforma?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Para clientes, o uso da plataforma é totalmente gratuito. Apenas pagam pelo serviço contratado. Para prestadores, aplicamos uma comissão de 30% sobre o valor do serviço, sem taxas ocultas ou mensalidades.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Como funciona o sistema de pagamento?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>O pagamento é dividido em duas partes: 50% ao confirmar o acordo (para cobrir materiais e deslocamento) и 50% após a aprovação final do serviço. O valor fica protegido em nossa plataforma até a conclusão.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>E se eu não ficar satisfeito com o serviço?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Oferecemos mediação profissional para resolver quaisquer problemas. Se o serviço não atender às expectativas, nossa equipe avaliará o caso e buscará a melhor solução para ambas as partes.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Como são selecionados os prestadores?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Realizamos verificação de documentos, avaliações de clientes anteriores e, em alguns casos, testes práticos. Apenas profissionais qualificados fazem parte da nossa rede.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA PARA AÇÃO -->
+  <section class="cta-section">
+    <div class="cta-container">
+      <div class="cta-content">
+        <h2>Pronto para Experimentar?</h2>
+        <p>Junte-se à nossa comunidade e descubra uma nova forma de conectar e crescer</p>
+        <div class="cta-buttons">
+          <a href="#contato" class="btn btn-primary shine-effect">
+            <span class="btn-icon"><i class="fas fa-handshake"></i></span>
+            Quero Contratar um Serviço
+          </a>
+          <a href="#prestador" class="btn btn-secondary btn-large shine-effect">
+            <span class="btn-icon"><i class="fas fa-user-tie"></i></span>
+            Quero Ser Prestador
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="Imagem para usar.png" alt="IJH Investimentos" class="logo-image">
+          </div>
+          <p>A IJH Investimentos conecta clientes a profissionais qualificados com segurança e transparência.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h3 class="footer-heading">Links Rápidos</h3>
+          <ul>
+            <li><a href="/HTML/index.html">Início</a></li>
+            <li><a href="/HTML/SobreNos.html">Sobre Nós</a></li>
+            <li><a href="/HTML/services.html">Serviços</a></li>
+            <li><a href="/HTML/ComoFunciona.html">Como Funciona</a></li>
+            <li><a href="#planos">Planos & Taxas</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h3 class="footer-heading">Para Prestadores</h3>
+          <ul>
+            <li><a href="#prestador">Seja um Prestador</a></li>
+            <li><a href="#">Vantagens</a></li>
+            <li><a href="#">Como Funciona</a></li>
+            <li><a href="#">Depoimentos</a></li>
+            <li><a href="#">Dúvidas Frequentes</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contato</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123, Maputo</p>
+          <p><i class="fas fa-phone"></i> +258 123 456 789</p>
+          <p><i class="fas fa-envelope"></i> info@ijhinvestimentos.co.mz</p>
+          <p><i class="fas fa-clock"></i> Seg-Sex: 9h-18h | Sáb: 10h-14h</p>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>© 2025 IJH Investimentos. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script src="ComoFunciona.js"></script>
+</body>
+</html>

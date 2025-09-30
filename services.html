@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Serviços - IJH Investimentos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/CSS/services.css">
+</head>
+<body>
+  <!-- Efeito de partículas circulares de fundo -->
+  <div class="floating-particles">
+    <div class="particle-circle circle-1"></div>
+    <div class="particle-circle circle-2"></div>
+    <div class="particle-circle circle-3"></div>
+    <div class="particle-circle circle-4"></div>
+    <div class="particle-circle circle-5"></div>
+    <div class="particle-circle circle-6"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="header">
+    <div class="header-container">
+      <!-- Logo com tamanho ajustado -->
+      <div class="logo">
+        <img src="Imagem para usar.png" alt="IJH Investimentos" class="logo-image">
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="/HTML/index.html" class="nav-link-item">Início</a></li>
+          <li><a href="/HTML/SobreNos.html" class="nav-link-item">Sobre Nós</a></li>
+          <li><a href="/HTML/services.html" class="nav-link-item active">Serviços</a></li>
+          <li><a href="/HTML/ComoFunciona.html" class="nav-link-item">Como Funciona</a></li>
+          <li><a href="/HTML/SerPrestador.html" class="nav-link-item">Seja Prestador</a></li>
+          <li><a href="/HTML/contato.html" class="nav-link-item">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-close">
+      <i class="fas fa-times"></i>
+    </div>
+    <ul>
+      <li><a href="index.html" class="sidebar-link">Início</a></li>
+      <li><a href="sobre.html" class="sidebar-link">Sobre Nós</a></li>
+      <li><a href="servicos.html" class="sidebar-link active">Serviços</a></li>
+      <li><a href="como-funciona.html" class="sidebar-link">Como Funciona</a></li>
+      <li><a href="planos.html" class="sidebar-link">Planos & Taxas</a></li>
+      <li><a href="prestador.html" class="sidebar-link">Seja Prestador</a></li>
+      <li><a href="contato.html" class="sidebar-link">Contato</a></li>
+    </ul>
+  </aside>
+
+  <!-- HERO SECTION PARA SERVIÇOS -->
+  <section class="services-hero" aria-label="Nossos Serviços">
+    <div class="services-hero-content">
+      <h1>Nossos Serviços</h1>
+      <p>Conectamos você aos melhores profissionais em diversas áreas, com segurança, qualidade e garantia de satisfação.</p>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS EM DESTAQUE - LAYOUT ORGANIZADO -->
+  <section class="services-categories">
+    <div class="section-header">
+      <h2>Serviços Disponíveis</h2>
+      <p>Encontre o profissional ideal para resolver sua necessidade</p>
+    </div>
+
+    <div class="categories-grid">
+      <!-- Construção e Reparação -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Construção e Reparação</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Serviços de Pedreiro</li>
+            <li><i class="fas fa-check-circle"></i> Carpintaria</li>
+            <li><i class="fas fa-check-circle"></i> Serralharia</li>
+            <li><i class="fas fa-check-circle"></i> Pintura Residencial</li>
+            <li><i class="fas fa-check-circle"></i> Assentamento de Pisos</li>
+          </ul>
+          <a href="#construcao" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <!-- Instalações e Manutenção -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-wrench"></i>
+          </div>
+          <h3>Instalações e Manutenção</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Instalações Elétricas</li>
+            <li><i class="fas fa-check-circle"></i> Canalização</li>
+            <li><i class="fas fa-check-circle"></i> Assistência Técnica em TI</li>
+            <li><i class="fas fa-check-circle"></i> Manutenção de Redes</li>
+            <li><i class="fas fa-check-circle"></i> Montagem de Móveis</li>
+          </ul>
+          <a href="#instalacoes" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <!-- Mecânica (NOVA CATEGORIA) -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3>Mecânica</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Mecânica Automotiva</li>
+            <li><i class="fas fa-check-circle"></i> Reparos em Motores</li>
+            <li><i class="fas fa-check-circle"></i> Troca de Óleo e Filtros</li>
+            <li><i class="fas fa-check-circle"></i> Manutenção Preventiva</li>
+            <li><i class="fas fa-check-circle"></i> Alinhamento e Balanceamento</li>
+          </ul>
+          <a href="#mecanica" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <!-- Transporte (NOVA CATEGORIA) -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3>Transporte</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Transporte de Cargas</li>
+            <li><i class="fas fa-check-circle"></i> Serviços de Mudança</li>
+            <li><i class="fas fa-check-circle"></i> Entregas Rápidas</li>
+            <li><i class="fas fa-check-circle"></i> Transporte Executivo</li>
+            <li><i class="fas fa-check-circle"></i> Logística e Distribuição</li>
+          </ul>
+          <a href="#transporte" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <!-- Criatividade e Marketing -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Criatividade e Marketing</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Gestão de Redes Sociais</li>
+            <li><i class="fas fa-check-circle"></i> Marketing Digital</li>
+            <li><i class="fas fa-check-circle"></i> Criação de Websites</li>
+            <li><i class="fas fa-check-circle"></i> Design Gráfico</li>
+            <li><i class="fas fa-check-circle"></i> Fotografia Profissional</li>
+          </ul>
+          <a href="#marketing" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <!-- Serviços Domésticos -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3>Serviços Domésticos</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Limpeza Residencial</li>
+            <li><i class="fas fa-check-circle"></i> Jardinagem</li>
+            <li><i class="fas fa-check-circle"></i> Dedetização</li>
+            <li><i class="fas fa-check-circle"></i> Organização de Ambientes</li>
+            <li><i class="fas fa-check-circle"></i> Cuidador de Idosos</li>
+          </ul>
+          <a href="#domesticos" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <!-- Eventos e Festas -->
+      <div class="category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            <i class="fas fa-glass-cheers"></i>
+          </div>
+          <h3>Eventos e Festas</h3>
+        </div>
+        <div class="category-content">
+          <ul class="service-list">
+            <li><i class="fas fa-check-circle"></i> Decoração de Eventos</li>
+            <li><i class="fas fa-check-circle"></i> Buffet e Alimentação</li>
+            <li><i class="fas fa-check-circle"></i> Fotografia de Eventos</li>
+            <li><i class="fas fa-check-circle"></i> Animação e Entretenimento</li>
+            <li><i class="fas fa-check-circle"></i> Equipamentos para Festas</li>
+          </ul>
+          <a href="#eventos" class="btn btn-secondary">Ver Detalhes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETALHES DOS SERVIÇOS -->
+  <section id="construcao" class="service-detail">
+    <div class="detail-container">
+      <div class="detail-content">
+        <h2>Construção e Reparação</h2>
+        <p>Serviços especializados em construção civil, reformas e reparações para sua casa ou empresa.</p>
+        
+        <div class="service-features">
+          <div class="feature">
+            <i class="fas fa-hard-hat"></i>
+            <h4>Serviços de Pedreiro</h4>
+            <p>Construção, remodelação e pequenas reparações com profissionais qualificados.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-hammer"></i>
+            <h4>Carpintaria</h4>
+            <p>Móveis sob medida, portas, janelas e reparações em madeira com acabamento perfeito.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-border-style"></i>
+            <h4>Serralharia</h4>
+            <p>Portões, grades, estruturas metálicas e manutenções com materiais de qualidade.</p>
+          </div>
+        </div>
+        
+        <a href="#contato" class="btn btn-primary">
+          <span class="btn-icon"><i class="fas fa-calendar-check"></i></span>
+          Solicitar Serviço
+        </a>
+      </div>
+      
+      <div class="detail-image">
+        <img src="https://images.pexels.com/photos/209235/pexels-photo-209235.jpeg" alt="Construção e Reparação">
+      </div>
+    </div>
+  </section>
+
+  <section id="instalacoes" class="service-detail alt-bg">
+    <div class="detail-container reverse">
+      <div class="detail-content">
+        <h2>Instalações e Manutenção</h2>
+        <p>Profissionais especializados em instalações, reparos e manutenção preventiva para seu lar ou negócio.</p>
+        
+        <div class="service-features">
+          <div class="feature">
+            <i class="fas fa-bolt"></i>
+            <h4>Instalações Elétricas</h4>
+            <p>Instalações elétricas seguras, reparações e manutenção preventiva por eletricistas certificados.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-faucet"></i>
+            <h4>Canalização</h4>
+            <p>Reparação de fugas, instalação de sistemas de água e esgoto com garantia de qualidade.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-laptop"></i>
+            <h4>Assistência Técnica em TI</h4>
+            <p>Manutenção de computadores, redes, limpeza, otimização e suporte técnico especializado.</p>
+          </div>
+        </div>
+        
+        <a href="#contato" class="btn btn-primary">
+          <span class="btn-icon"><i class="fas fa-calendar-check"></i></span>
+          Solicitar Serviço
+        </a>
+      </div>
+      
+      <div class="detail-image">
+        <img src="https://images.pexels.com/photos/4107265/pexels-photo-4107265.jpeg" alt="Instalações e Manutenção">
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVA SEÇÃO: MECÂNICA -->
+  <section id="mecanica" class="service-detail">
+    <div class="detail-container">
+      <div class="detail-content">
+        <h2>Mecânica</h2>
+        <p>Serviços especializados em mecânica automotiva e manutenção de veículos com profissionais qualificados.</p>
+        
+        <div class="service-features">
+          <div class="feature">
+            <i class="fas fa-car"></i>
+            <h4>Mecânica Automotiva</h4>
+            <p>Reparos em motores, sistemas de transmissão, freios e suspensão com garantia de qualidade.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-oil-can"></i>
+            <h4>Troca de Óleo e Filtros</h4>
+            <p>Serviço completo de troca de óleo e filtros utilizando produtos de alta qualidade.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-tachometer-alt"></i>
+            <h4>Alinhamento e Balanceamento</h4>
+            <p>Alinhamento de direção e balanceamento de rodas para maior segurança e durabilidade dos pneus.</p>
+          </div>
+        </div>
+        
+        <a href="#contato" class="btn btn-primary">
+          <span class="btn-icon"><i class="fas fa-calendar-check"></i></span>
+          Solicitar Serviço
+        </a>
+      </div>
+      
+      <div class="detail-image">
+        <img src="https://images.pexels.com/photos/164634/pexels-photo-164634.jpeg" alt="Serviços de Mecânica">
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVA SEÇÃO: TRANSPORTE -->
+  <section id="transporte" class="service-detail alt-bg">
+    <div class="detail-container reverse">
+      <div class="detail-content">
+        <h2>Transporte</h2>
+        <p>Serviços de transporte e logística para atender suas necessidades de deslocamento e entrega.</p>
+        
+        <div class="service-features">
+          <div class="feature">
+            <i class="fas fa-boxes"></i>
+            <h4>Transporte de Cargas</h4>
+            <p>Transporte seguro de cargas de diversos tamanhos com veículos adequados para cada necessidade.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-truck-moving"></i>
+            <h4>Serviços de Mudança</h4>
+            <p>Mudanças residenciais e comerciais com equipe especializada e cuidadosa com seus pertences.</p>
+          </div>
+          
+          <div class="feature">
+            <i class="fas fa-shipping-fast"></i>
+            <h4>Entregas Rápidas</h4>
+            <p>Serviço de entregas rápidas e eficientes para documentos e encomendas na sua cidade.</p>
+          </div>
+        </div>
+        
+        <a href="#contato" class="btn btn-primary">
+          <span class="btn-icon"><i class="fas fa-calendar-check"></i></span>
+          Solicitar Serviço
+        </a>
+      </div>
+      
+      <div class="detail-image">
+        <img src="https://images.pexels.com/photos/4391470/pexels-photo-4391470.jpeg" alt="Serviços de Transporte">
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA - PROCESSO MELHORADO -->
+  <section class="process-section">
+    <div class="section-header">
+      <h2>Como Funciona</h2>
+      <p>Conheça nosso processo simplificado e seguro para contratar serviços</p>
+    </div>
+    
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-number">1</div>
+        <div class="step-icon">
+          <i class="fas fa-clipboard-list"></i>
+        </div>
+        <div class="step-content">
+          <h3>Solicitação</h3>
+          <p>Descreva o serviço que precisa através do nosso site, app ou telefone.</p>
+        </div>
+      </div>
+      
+      <div class="process-step">
+        <div class="step-number">2</div>
+        <div class="step-icon">
+          <i class="fas fa-search"></i>
+        </div>
+        <div class="step-content">
+          <h3>Busca Inteligente</h3>
+          <p>Nosso sistema encontra os melhores profissionais para sua necessidade.</p>
+        </div>
+      </div>
+      
+      <div class="process-step">
+        <div class="step-number">3</div>
+        <div class="step-icon">
+          <i class="fas fa-file-contract"></i>
+        </div>
+        <div class="step-content">
+          <h3>Proposta e Contrato</h3>
+          <p>Receba propostas detalhadas e formalize com contrato protegido.</p>
+        </div>
+      </div>
+      
+      <div class="process-step">
+        <div class="step-number">4</div>
+        <div class="step-icon">
+          <i class="fas fa-tools"></i>
+        </div>
+        <div class="step-content">
+          <h3>Execução</h3>
+          <p>O profissional executa o serviço com qualidade e acompanhamento da IJH.</p>
+        </div>
+      </div>
+      
+      <div class="process-step">
+        <div class="step-number">5</div>
+        <div class="step-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="step-content">
+          <h3>Conclusão e Pagamento</h3>
+          <p>Aprove o serviço concluído e realize o pagamento de forma segura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="benefits-section">
+    <div class="section-header">
+      <h2>Vantagens de Trabalhar com a IJH</h2>
+      <p>Porque escolher nossos serviços faz a diferença</p>
+    </div>
+    
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+        <h3>Prestadores Verificados</h3>
+        <p>Todos os profissionais passam por processo de seleção e verificação de antecedentes.</p>
+      </div>
+      
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-file-contract"></i>
+        </div>
+        <h3>Contrato Protegido</h3>
+        <p>Acordo formalizado com cláusulas que protegem ambas as partes envolvidas.</p>
+      </div>
+      
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-lock"></i>
+        </div>
+        <h3>Pagamento Seguro</h3>
+        <p>Sistema de pagamento em duas etapas com segurança para cliente e prestador.</p>
+      </div>
+      
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>Suporte Integral</h3>
+        <p>Acompanhamos todo o processo até a completa satisfação do cliente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION COM IMAGEM DE FUNDO -->
+  <section class="services-cta">
+    <div class="cta-background">
+      <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg" alt="Profissionais trabalhando">
+    </div>
+    <div class="cta-content">
+      <h2>Pronto para encontrar o profissional ideal?</h2>
+      <p>Solicite um orçamento sem compromisso e receba propostas de profissionais qualificados</p>
+      <div class="cta-buttons">
+        <a class="btn btn-large btn-primary" href="#contato">
+          <span class="btn-icon"><i class="fas fa-handshake"></i></span>
+          Solicitar Serviço
+        </a>
+        <a class="btn btn-large btn-secondary" href="#prestador">
+          <span class="btn-icon"><i class="fas fa-user-tie"></i></span>
+          Sou Prestador
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <img src="Imagem para usar.png" alt="IJH Investimentos" class="logo-image">
+        </div>
+        <p>A IJH Investimentos conecta clientes a profissionais qualificados com segurança e transparência.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3 class="footer-heading">Links Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="como-funciona.html">Como Funciona</a></li>
+          <li><a href="planos.html">Planos & Taxas</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h3 class="footer-heading">Para Prestadores</h3>
+        <ul>
+          <li><a href="prestador.html">Seja um Prestador</a></li>
+          <li><a href="#">Vantagens</a></li>
+          <li><a href="#">Como Funciona</a></li>
+          <li><a href="#">Depoimentos</a></li>
+          <li><a href="#">Dúvidas Frequentes</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h3 class="footer-heading">Contato</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123, Lisboa</p>
+        <p><i class="fas fa-phone"></i> +351 123 456 789</p>
+        <p><i class="fas fa-envelope"></i> info@ijhinvestimentos.pt</p>
+        <p><i class="fas fa-clock"></i> Seg-Sex: 9h-18h | Sáb: 10h-14h</p>
+        <div class="professional-links">
+          <a href="#"><i class="fas fa-globe"></i> Site Corporativo</a>
+          <a href="#"><i class="fas fa-briefcase"></i> Portal do Prestador</a>
+          <a href="#"><i class="fas fa-user"></i> Área do Cliente</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      <p>© 2025 IJH Investimentos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="/JavaScript/services.js"></script>
+</body>
+</html>

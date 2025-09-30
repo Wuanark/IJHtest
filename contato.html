@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - IJH Investimentos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+    <!-- Header do arquivo Total -->
+    <header id="header" class="header">
+        <div class="header-container">
+            <!-- Logo com tamanho ajustado -->
+            <div class="logo">
+                <img src="/Assets/Logo da IJH/Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+            </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="/HTML/index.html" class="nav-link-item">Início</a></li>
+          <li><a href="/HTML/SobreNos.html" class="nav-link-item">Sobre Nós</a></li>
+          <li><a href="/HTML/services.html" class="nav-link-item">Serviços</a></li>
+          <li><a href="/HTML/ComoFunciona.html" class="nav-link-item">Como Funciona</a></li>
+          <li><a href="/HTML/SerPrestador.html" class="nav-link-item">Seja Prestador</a></li>
+          <li><a href="/HTML/contato.html" class="nav-link-item active">Contato</a></li>
+        </ul>
+      </nav>
+
+            <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR MOBILE do arquivo Total -->
+    <aside id="sidebar" class="sidebar" aria-hidden="true">
+        <div class="sidebar-close">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul>
+            <li><a href="index.html" class="sidebar-link">Início</a></li>
+            <li><a href="servicos.html" class="sidebar-link">Serviços</a></li>
+            <li><a href="contato.html" class="sidebar-link active">Contato</a></li>
+            <li><a href="#como-funciona" class="sidebar-link">Como Funciona</a></li>
+            <li><a href="#planos" class="sidebar-link">Planos</a></li>
+            <li><a href="#prestador" class="sidebar-link">Seja Prestador</a></li>
+        </ul>
+    </aside>
+
+    <!-- Hero Section Centralizada e Simplificada -->
+    <section class="contact-hero">
+        <div class="hero-background">
+            <div class="hero-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+            <div class="hero-grid-lines">
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+            </div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Conecte-se com a</span>
+                    <span class="title-line highlight">Excelência</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Sua ponte direta para soluções inteligentes. Converse com nossos especialistas 
+                    e transforme suas ideias em resultados extraordinários.
+                </p>
+                
+                <div class="hero-features">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <strong>Resposta em 24h</strong>
+                            <span>Atendimento ágil</span>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <strong>98% de Satisfação</strong>
+                            <span>Qualidade garantida</span>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="feature-text">
+                            <strong>50+ Projetos</strong>
+                            <span>Experiência comprovada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#form-tab" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Iniciar Conversa
+                    </a>
+                    <a href="tel:+351123456789" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        Ligar Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato por Holograma - Modificado -->
+    <section class="hologram-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Escolha Sua Forma de Conexão</h2>
+                <p>Interface holográfica de contato - selecione o método preferido</p>
+            </div>
+            
+            <div class="hologram-grid">
+                <!-- Removida a videochamada -->
+                
+                <div class="hologram-card" data-method="voice">
+                    <div class="hologram-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Chamada de Voz</h3>
+                    <p>Conversa direta e pessoal para soluções rápidas</p>
+                    <div class="hologram-effect"></div>
+                </div>
+                
+                <!-- WhatsApp no lugar do Chat Ao Vivo -->
+                <div class="hologram-card" data-method="whatsapp">
+                    <div class="hologram-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Mensagens instantâneas com resposta imediata</p>
+                    <div class="hologram-effect"></div>
+                </div>
+                
+                <div class="hologram-card" data-method="message">
+                    <div class="hologram-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Mensagem</h3>
+                    <p>Detalhe seu projeto com calma, retornamos em 24h</p>
+                    <div class="hologram-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interface de Contato Dinâmica -->
+    <section class="dynamic-contact" id="form-tab">
+        <div class="contact-interface">
+            <div class="interface-header">
+                <h3>Painel de Contato Interativo</h3>
+                <div class="interface-controls">
+                    <button class="control-btn active" data-tab="form">Formulário</button>
+                    <button class="control-btn" data-tab="map">Localização</button>
+                    <button class="control-btn" data-tab="team">Equipe</button>
+                </div>
+            </div>
+            
+            <div class="interface-content">
+                <!-- Aba do Formulário -->
+                <div class="tab-content active" id="form-tab-content">
+                    <form class="contact-form-3d" id="contactForm">
+                        <div class="form-group-3d">
+                            <input type="text" id="name" required>
+                            <label for="name">Nome Completo</label>
+                            <div class="input-decoration"></div>
+                        </div>
+                        
+                        <div class="form-group-3d">
+                            <input type="email" id="email" required>
+                            <label for="email">E-mail Profissional</label>
+                            <div class="input-decoration"></div>
+                        </div>
+                        
+                        <div class="form-group-3d">
+                            <select id="subject" required>
+                                <option value=""></option>
+                                <option value="consultoria">Consultoria Estratégica</option>
+                                <option value="parceria">Parceria Comercial</option>
+                                <option value="suporte">Suporte Técnico</option>
+                                <option value="desenvolvimento">Desenvolvimento de Projetos</option>
+                                <option value="outro">Outro Assunto</option>
+                            </select>
+                            <label for="subject">Tipo de Projeto</label>
+                            <div class="input-decoration"></div>
+                        </div>
+                        
+                        <div class="form-group-3d">
+                            <textarea id="message" required placeholder="Descreva seu projeto ou dúvida..."></textarea>
+                            <label for="message">Mensagem Detalhada</label>
+                            <div class="input-decoration"></div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn-3d">
+                            <span>Enviar Mensagem</span>
+                            <div class="btn-sparkle"></div>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Aba do Mapa -->
+                <div class="tab-content" id="map-tab-content">
+                    <div class="map-container-3d">
+                        <div class="map-visual">
+                            <div class="map-interface">
+                                <div class="map-point">
+                                    <div class="point-glow"></div>
+                                    <div class="point-core"></div>
+                                </div>
+                                <div class="map-ripple"></div>
+                            </div>
+                        </div>
+                        <div class="map-info">
+                            <h4>Nossa Localização Estratégica</h4>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Av. Principal, 123, Lisboa</strong>
+                                    <span>Centro Empresarial Moderno</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Segunda a Sexta: 9h-18h</strong>
+                                    <span>Sábados: 10h-14h (plantão)</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-subway"></i>
+                                <div>
+                                    <strong>Estação: Parque</strong>
+                                    <span>Linha azul - 5min a pé</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Aba da Equipe -->
+                <div class="tab-content" id="team-tab-content">
+                    <div class="team-carousel">
+                        <div class="team-member-3d">
+                            <div class="member-card">
+                                <div class="member-avatar">
+                                    <div class="avatar-glow"></div>
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Ana Silva">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Ana Silva</h4>
+                                    <span class="member-role">Gerente de Atendimento</span>
+                                    <p>Especialista em entender necessidades e propor soluções criativas</p>
+                                    <div class="member-contact">
+                                        <a href="mailto:ana.silva@ijh.pt" class="contact-link">
+                                            <i class="fas fa-envelope"></i>
+                                            ana.silva@ijh.pt
+                                        </a>
+                                        <a href="tel:+351123456781" class="contact-link">
+                                            <i class="fas fa-phone"></i>
+                                            +351 123 456 781
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="team-member-3d">
+                            <div class="member-card">
+                                <div class="member-avatar">
+                                    <div class="avatar-glow"></div>
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Carlos Mendes">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Carlos Mendes</h4>
+                                    <span class="member-role">Especialista em Projetos</span>
+                                    <p>Transforma ideias em projetos executáveis com eficiência</p>
+                                    <div class="member-contact">
+                                        <a href="mailto:carlos.mendes@ijh.pt" class="contact-link">
+                                            <i class="fas fa-envelope"></i>
+                                            carlos.mendes@ijh.pt
+                                        </a>
+                                        <a href="tel:+351123456782" class="contact-link">
+                                            <i class="fas fa-phone"></i>
+                                            +351 123 456 782
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="team-member-3d">
+                            <div class="member-card">
+                                <div class="member-avatar">
+                                    <div class="avatar-glow"></div>
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Marina Oliveira">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Marina Oliveira</h4>
+                                    <span class="member-role">Suporte ao Cliente</span>
+                                    <p>Garante a melhor experiência do início ao fim do projeto</p>
+                                    <div class="member-contact">
+                                        <a href="mailto:marina.oliveira@ijh.pt" class="contact-link">
+                                            <i class="fas fa-envelope"></i>
+                                            marina.oliveira@ijh.pt
+                                        </a>
+                                        <a href="tel:+351123456783" class="contact-link">
+                                            <i class="fas fa-phone"></i>
+                                            +351 123 456 783
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Interativo Melhorado -->
+    <section class="interactive-faq">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Perguntas Frequentes</h2>
+                <p>Tire suas dúvidas sobre nosso processo de atendimento</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-visual">
+                    <div class="faq-orb">
+                        <div class="orb-core"></div>
+                        <div class="orb-ring"></div>
+                        <div class="orb-particle"></div>
+                    </div>
+                </div>
+                
+                <div class="faq-content">
+                    <div class="faq-accordion">
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Como agendar uma consultoria inicial?</h4>
+                                    <span>Processo de agendamento e primeiros passos</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Nosso processo é simples e eficiente: utilize o formulário acima para descrever suas necessidades, ou ligue para nosso número. Agendamos uma reunião inicial gratuita de 30 minutos para entender profundamente seu projeto e apresentar como podemos ajudar.</p>
+                                <div class="accordion-tips">
+                                    <div class="tip">
+                                        <i class="fas fa-lightbulb"></i>
+                                        <span>Prepare-se com antecedência: tenha em mente seus objetivos principais</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Qual o tempo médio de resposta?</h4>
+                                    <span>Nossos prazos de atendimento</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Respondemos todas as consultas dentro de 24 horas úteis. Para casos urgentes, nosso chat ao vivo garante resposta imediata durante o horário comercial. Projetos complexos podem demandar análise mais detalhada, mas sempre mantemos você informado sobre o andamento.</p>
+                                <div class="accordion-stats">
+                                    <div class="stat">
+                                        <strong>94%</strong>
+                                        <span>respostas em até 4h</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>24h</strong>
+                                        <span>prazo máximo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-globe-americas"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Atendem internacionalmente?</h4>
+                                    <span>Alcance global dos nossos serviços</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Sim! Trabalhamos com clientes em todo o mundo através de reuniões virtuais, suporte remoto e acompanhamento digital. Já atendemos projetos em 15 países diferentes, adaptando nossa comunicação e metodologia para cada cultura e fuso horário.</p>
+                                <div class="accordion-features">
+                                    <span class="feature-tag">Reuniões multiculturais</span>
+                                    <span class="feature-tag">Suporte em 3 idiomas</span>
+                                    <span class="feature-tag">Adaptação a fusos horários</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Como é garantida a confidencialidade?</h4>
+                                    <span>Segurança das informações compartilhadas</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Utilizamos protocolos de segurança avançados, incluindo criptografia de ponta a ponta, NDAs personalizados e servidores protegidos. Suas informações são tratadas com absoluta confidencialidade, seguindo as regulamentações GDPR e LGPD.</p>
+                                <div class="security-badges">
+                                    <div class="badge">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>SSL 256-bit</span>
+                                    </div>
+                                    <div class="badge">
+                                        <i class="fas fa-file-contract"></i>
+                                        <span>NDA Automático</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="Imagem para usar.png" alt="IJH Investimentos" class="logo-image">
+                </div>
+                <p>Conectando ideias brilhantes a resultados extraordinários desde 2020.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-heading">Navegação</h3>
+                <ul>
+                    <li><a href="index.html">Página Inicial</a></li>
+                    <li><a href="servicos.html">Nossos Serviços</a></li>
+                    <li><a href="contato.html">Fale Conosco</a></li>
+                    <li><a href="#como-funciona">Metodologia</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-heading">Para Parceiros</h3>
+                <ul>
+                    <li><a href="#prestador">Seja um Prestador</a></li>
+                    <li><a href="#">Vantagens</a></li>
+                    <li><a href="#">Processo de Admissão</a></li>
+                    <li><a href="#">Depoimentos</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-heading">Contato Rápido</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Av. Principal, 123</strong>
+                        <span>Lisboa, Portugal</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>+351 123 456 789</strong>
+                        <span>Segunda a Sexta</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>info@ijhinvestimentos.pt</strong>
+                        <span>Respondemos em 24h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 IJH Investimentos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmação -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Mensagem Enviada com Sucesso!</h3>
+            <p>Sua mensagem foi recebida e entraremos em contato dentro de 24 horas. Enviamos um e-mail de confirmação para sua caixa de entrada.</p>
+            <button class="modal-close" id="modalClose">Continuar Navegando</button>
+        </div>
+    </div>
+
+    <script src="contato.js"></script>
+</body>
+</html>

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seja Prestador - IJH Investimentos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+  <link rel="stylesheet" href="SerPrestador.css">
+</head>
+<body>
+  <!-- Efeito de partículas circulares de fundo -->
+  <div class="floating-particles">
+    <div class="particle-circle circle-1"></div>
+    <div class="particle-circle circle-2"></div>
+    <div class="particle-circle circle-3"></div>
+    <div class="particle-circle circle-4"></div>
+    <div class="particle-circle circle-5"></div>
+    <div class="particle-circle circle-6"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="header">
+    <div class="header-container">
+      <div class="logo">
+        <img src="/Assets/Logo da IJH/Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="/HTML/index.html" class="nav-link-item">Início</a></li>
+          <li><a href="/HTML/SobreNos.html" class="nav-link-item">Sobre Nós</a></li>
+          <li><a href="/HTML/services.html" class="nav-link-item">Serviços</a></li>
+          <li><a href="/HTML/ComoFunciona.html" class="nav-link-item">Como Funciona</a></li>
+          <li><a href="/HTML/SerPrestador.html" class="nav-link-item active">Seja Prestador</a></li>
+          <li><a href="/HTML/contato.html" class="nav-link-item">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-close">
+      <i class="fas fa-times"></i>
+    </div>
+    <ul>
+      <li><a href="index.html" class="sidebar-link">Início</a></li>
+      <li><a href="SobreNos.html" class="sidebar-link">Sobre Nós</a></li>
+      <li><a href="#servicos" class="sidebar-link">Serviços</a></li>
+      <li><a href="#como-funciona" class="sidebar-link">Como Funciona</a></li>
+      <li><a href="#planos" class="sidebar-link">Planos & Taxas</a></li>
+      <li><a href="SejaPrestador.html" class="sidebar-link active">Seja Prestador</a></li>
+      <li><a href="#contato" class="sidebar-link">Contato</a></li>
+    </ul>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <section class="prestador-hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Transforme Seu Talento em Oportunidades</h1>
+      <p class="hero-subtitle">Junte-se à rede de profissionais mais confiável de Moçambique</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="150">0</span>
+          <span class="stat-label">Prestadores Ativos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="500">0</span>
+          <span class="stat-label">Serviços Concluídos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="98">0</span>
+          <span class="stat-symbol">%</span>
+          <span class="stat-label">Satisfação do Cliente</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#cadastro" class="btn btn-primary shine-effect">
+          <span class="btn-icon"><i class="fas fa-user-plus"></i></span>
+          Cadastre-se Agora
+        </a>
+        <a href="#vantagens" class="btn btn-secondary shine-effect">
+          <span class="btn-icon"><i class="fas fa-star"></i></span>
+          Conheça as Vantagens
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-cards">
+        <div class="professional-card">
+          <div class="card-avatar">
+            <img src="https://images.pexels.com/photos/3777943/pexels-photo-3777943.jpeg" alt="Prestador">
+          </div>
+          <div class="card-content">
+            <h4>Carlos Manuel</h4>
+            <p>Eletricista · Maputo</p>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <span>4.9</span>
+            </div>
+          </div>
+        </div>
+        <div class="professional-card">
+          <div class="card-avatar">
+            <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg" alt="Prestadora">
+          </div>
+          <div class="card-content">
+            <h4>Ana Silva</h4>
+            <p>Desenvolvedora · Matola</p>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <span>5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="professional-card">
+          <div class="card-avatar">
+            <img src="https://images.pexels.com/photos/4926674/pexels-photo-4926674.jpeg" alt="Prestador">
+          </div>
+          <div class="card-content">
+            <h4>João Tembe</h4>
+            <p>Pintor · Beira</p>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <span>4.8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANTAGENS SECTION -->
+  <section id="vantagens" class="advantages-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Vantagens de Ser Prestador IJH</h2>
+        <p class="section-subtitle">Descubra por que centenas de profissionais escolhem nossa plataforma</p>
+      </div>
+
+      <div class="advantages-grid">
+        <div class="advantage-item">
+          <div class="advantage-icon">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <div class="advantage-content">
+            <h3>Mais Oportunidades</h3>
+            <p>Acesso a centenas de clientes procurando por serviços especializados em toda Moçambique.</p>
+          </div>
+        </div>
+        
+        <div class="advantage-item">
+          <div class="advantage-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <div class="advantage-content">
+            <h3>Proteção Total</h3>
+            <p>Contratos seguros, pagamento garantido e suporte jurídico em todas as transações.</p>
+          </div>
+        </div>
+        
+        <div class="advantage-item">
+          <div class="advantage-icon">
+            <i class="fas fa-percentage"></i>
+          </div>
+          <div class="advantage-content">
+            <h3>Taxa Justa</h3>
+            <p>Apenas 30% de comissão, uma das mais competitivas do mercado, sem taxas ocultas.</p>
+          </div>
+        </div>
+        
+        <div class="advantage-item">
+          <div class="advantage-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="advantage-content">
+            <h3>Crescimento Contínuo</h3>
+            <p>Construa sua reputação com avaliações positivas e aumente suas chances de ser selecionado.</p>
+          </div>
+        </div>
+        
+        <div class="advantage-item">
+          <div class="advantage-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="advantage-content">
+            <h3>Flexibilidade</h3>
+            <p>Escolha os trabalhos que deseja realizar e defina sua própria agenda de trabalho.</p>
+          </div>
+        </div>
+        
+        <div class="advantage-item">
+          <div class="advantage-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="advantage-content">
+            <h3>Capacitação</h3>
+            <p>Acesso a materiais de treinamento e dicas para melhorar seus serviços e atendimento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM PODE SER PRESTADOR SECTION -->
+  <section class="eligibility-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Quem Pode Se Tornar Prestador</h2>
+        <p class="section-subtitle">Requisitos para fazer parte da nossa rede de profissionais</p>
+      </div>
+
+      <div class="eligibility-content">
+        <div class="eligibility-criteria">
+          <div class="criteria-item">
+            <div class="criteria-icon">
+              <i class="fas fa-id-card"></i>
+            </div>
+            <div class="criteria-details">
+              <h3>Maioridade Legal</h3>
+              <p>Ter mais de 18 anos e documentação válida em Moçambique.</p>
+            </div>
+          </div>
+          
+          <div class="criteria-item">
+            <div class="criteria-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <div class="criteria-details">
+              <h3>Experiência Comprovada</h3>
+              <p>Possuir habilidades e experiência na área de atuação desejada.</p>
+            </div>
+          </div>
+          
+          <div class="criteria-item">
+            <div class="criteria-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <div class="criteria-details">
+              <h3>Compromisso com Qualidade</h3>
+              <p>Dedicacao à excelência no atendimento и execução dos serviços.</p>
+            </div>
+          </div>
+          
+          <div class="criteria-item">
+            <div class="criteria-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="criteria-details">
+              <h3>Acesso à Tecnologia</h3>
+              <p>Possuir smartphone e acesso à internet para receber solicitações.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="eligibility-visual">
+          <div class="visual-container">
+            <div class="floating-badge">
+              <i class="fas fa-check-circle"></i>
+              <span>Você se encaixa?</span>
+            </div>
+            <div class="visual-card">
+              <h4>Pronto para começar?</h4>
+              <p>Junte-se a nós e transforme seu talento em uma carreira de sucesso</p>
+              <a href="#cadastro" class="btn btn-primary">Quero me Cadastrar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO SECTION -->
+  <section class="process-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Como Se Tornar Um Prestador</h2>
+        <p class="section-subtitle">Siga estes passos simples e comece a receber propostas de trabalho</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-item">
+          <div class="process-number">1</div>
+          <div class="process-content">
+            <h3>Cadastro Online</h3>
+            <p>Preencha nosso formulário com suas informações pessoais e profissionais.</p>
+          </div>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">2</div>
+          <div class="process-content">
+            <h3>Análise de Perfil</h3>
+            <p>Nossa equipe avalia suas qualificações para garantir a qualidade dos serviços.</p>
+          </div>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">3</div>
+          <div class="process-content">
+            <h3>Ativação da Conta</h3>
+            <p>Após aprovação, sua conta é ativada e você começa a receber propostas.</p>
+          </div>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">4</div>
+          <div class="process-content">
+            <h3>Primeiro Serviço</h3>
+            <p>Escolha um trabalho, execute com excelência e receba seu pagamento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS SECTION -->
+  <section class="categories-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Categorias em Destaque</h2>
+        <p class="section-subtitle">Áreas com maior demanda de clientes na nossa plataforma</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-item">
+          <div class="category-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Reformas e Reparos</h3>
+          <p>Serviços gerais de construção, reparos domésticos e pequenas reformas.</p>
+        </div>
+        
+        <div class="category-item">
+          <div class="category-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>Instalações Elétricas</h3>
+          <p>Instalação, manutenção e reparos em sistemas elétricos residenciais e comerciais.</p>
+        </div>
+        
+        <div class="category-item">
+          <div class="category-icon">
+            <i class="fas fa-faucet"></i>
+          </div>
+          <h3>Hidráulica</h3>
+          <p>Instalação e reparos hidráulicos, encanamento e soluções para vazamentos.</p>
+        </div>
+        
+        <div class="category-item">
+          <div class="category-icon">
+            <i class="fas fa-paint-roller"></i>
+          </div>
+          <h3>Pintura</h3>
+          <p>Serviços profissionais de pintura residencial, comercial e industrial.</p>
+        </div>
+        
+        <div class="category-item">
+          <div class="category-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Tecnologia</h3>
+          <p>Desenvolvimento web, suporte técnico, redes e soluções em TI.</p>
+        </div>
+        
+        <div class="category-item">
+          <div class="category-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3>Jardinagem</h3>
+          <p>Manutenção de jardins, paisagismo e serviços de limpeza de áreas verdes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL SECTION -->
+  <section class="final-cta-section">
+    <div class="cta-container">
+      <div class="cta-content">
+        <h2>Pronto para Transformar seu Talento em Oportunidades?</h2>
+        <p>Junte-se a centenas de profissionais que já descobriram uma nova maneira de trabalhar e crescer</p>
+        <div class="cta-buttons">
+          <a href="#cadastro" class="btn btn-primary shine-effect">
+            <span class="btn-icon"><i class="fas fa-user-plus"></i></span>
+            Quero me Cadastrar Agora
+          </a>
+          <a href="#vantagens" class="btn btn-secondary shine-effect">
+            <span class="btn-icon"><i class="fas fa-question-circle"></i></span>
+            Saiba Mais
+          </a>
+        </div>
+      </div>
+      <div class="cta-visual">
+        <div class="cta-card">
+          <i class="fas fa-rocket"></i>
+          <h4>Cadastro Rápido</h4>
+          <p>Leva menos de 10 minutos</p>
+        </div>
+        <div class="cta-card">
+          <i class="fas fa-bolt"></i>
+          <h4>Ativação Imediata</h4>
+          <p>Comece a trabalhar em até 48h</p>
+        </div>
+        <div class="cta-card">
+          <i class="fas fa-hand-holding-usd"></i>
+          <h4>Pagamento Garantido</h4>
+          <p>Receba assim que terminar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="/Assets/Logo da IJH/Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+          </div>
+          <p>A IJH Investimentos conecta clientes a profissionais qualificados com segurança e transparência.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h3 class="footer-heading">Links Rápidos</h3>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="SobreNos.html">Sobre Nós</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#planos">Planos & Taxas</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h3 class="footer-heading">Para Prestadores</h3>
+          <ul>
+            <li><a href="SejaPrestador.html">Seja um Prestador</a></li>
+            <li><a href="#vantagens">Vantagens</a></li>
+            <li><a href="#processo">Como Funciona</a></li>
+            <li><a href="#categorias">Categorias</a></li>
+            <li><a href="#duvidas">Dúvidas Frequentes</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contato</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123, Maputo</p>
+          <p><i class="fas fa-phone"></i> +258 123 456 789</p>
+          <p><i class="fas fa-envelope"></i> info@ijhinvestimentos.co.mz</p>
+          <p><i class="fas fa-clock"></i> Seg-Sex: 9h-18h | Sáb: 10h-14h</p>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>© 2025 IJH Investimentos. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script src="SejaPrestador.js"></script>
+</body>
+</html>

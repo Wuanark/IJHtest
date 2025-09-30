@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IJH Investimentos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Efeito de partículas circulares de fundo -->
+  <div class="floating-particles">
+    <div class="particle-circle circle-1"></div>
+    <div class="particle-circle circle-2"></div>
+    <div class="particle-circle circle-3"></div>
+    <div class="particle-circle circle-4"></div>
+    <div class="particle-circle circle-5"></div>
+    <div class="particle-circle circle-6"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="header">
+    <div class="header-container">
+      <!-- Logo com tamanho ajustado -->
+      <div class="logo">
+        <img src="/Assets/Logo da IJH/Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="/HTML/index.html" class="nav-link-item active">Início</a></li>
+          <li><a href="/HTML/SobreNos.html" class="nav-link-item">Sobre Nós</a></li>
+          <li><a href="/HTML/services.html" class="nav-link-item">Serviços</a></li>
+          <li><a href="/HTML/ComoFunciona.html" class="nav-link-item">Como Funciona</a></li>
+          <li><a href="/HTML/SerPrestador.html" class="nav-link-item">Seja Prestador</a></li>
+          <li><a href="/HTML/contato.html" class="nav-link-item">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-close">
+      <i class="fas fa-times"></i>
+    </div>
+    <ul>
+      <li><a href="#home" class="sidebar-link">Início</a></li>
+      <li><a href="#sobre" class="sidebar-link">Sobre Nós</a></li>
+      <li><a href="#servicos" class="sidebar-link">Serviços</a></li>
+      <li><a href="#como-funciona" class="sidebar-link">Como Funciona</a></li>
+      <li><a href="#planos" class="sidebar-link">Planos & Taxas</a></li>
+      <li><a href="#prestador" class="sidebar-link">Seja Prestador</a></li>
+      <li><a href="#contato" class="sidebar-link">Contato</a></li>
+    </ul>
+  </aside>
+
+  <!-- HERO SECTION ORIGINAL (mantida conforme solicitado) -->
+  <section id="home" class="hero" aria-label="Início">
+    <!-- partículas interativas -->
+    <div id="particles-js" aria-hidden="true"></div>
+
+    <!-- galeria como background com efeito diagonal -->
+    <div class="gallery-background" aria-hidden="true">
+      <div class="gallery">
+        <!-- Coluna 1 -->
+        <div class="column scroll-up">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/4.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/5.jpg" alt="Trabalhador">
+
+          <!-- duplicação para loop contínuo -->
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/4.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/5.jpg" alt="Trabalhador">
+        </div>
+
+        <!-- Coluna 2 -->
+        <div class="column scroll-down">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/4.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/5.jpg" alt="Trabalhador">
+
+          <!-- duplicação -->
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/4.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/5.jpg" alt="Trabalhador">
+        </div>
+
+        <!-- Coluna 3 -->
+        <div class="column scroll-up">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/6.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/7.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/8.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Trabalhador">
+
+          <!-- duplicação -->
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/6.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/7.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/8.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Trabalhador">
+        </div>
+
+        <!-- Coluna 4 -->
+        <div class="column scroll-down">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/6.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/7.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/8.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Trabalhador">
+
+          <!-- duplicação -->
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/6.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/7.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/8.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Trabalhador">
+        </div>
+
+        <!-- Coluna 5 -->
+        <div class="column scroll-up">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/10.jpg" alt="Trabalhador">
+
+          <!-- duplicação -->
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/1.jpg" alt="Mecânico">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/2.jpg" alt="Construtor">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/3.jpg" alt="Jardineiro">
+          <img loading="lazy" src="/Assets/Imagens dos profissionais/10.jpg" alt="Trabalhador">
+        </div>
+      </div>
+    </div>
+
+    <!-- conteúdo sobreposto SEM fundo preto -->
+    <div class="hero-content">
+      <h1>A Ponte Segura entre Quem Precisa e Quem Faz Bem.</h1>
+      <p>Com a IJH Investimentos, encontra profissionais confiáveis para resolver qualquer necessidade, de forma rápida, transparente e com contrato garantido.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#contato">
+          <span class="btn-icon"><i class="fas fa-handshake"></i></span>
+          Peça um Serviço Agora
+        </a>
+        <a class="btn btn-secondary" href="#prestador">
+          <span class="btn-icon"><i class="fas fa-user-tie"></i></span>
+          Quero ser Prestador
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVAS SEÇÕES DO SEGUNDO CÓDIGO -->
+  
+  <!-- STATS SECTION -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-card">
+        <div class="stat-circle">
+          <span class="stat-number" data-count="247">0</span>
+        </div>
+        <span class="stat-label">Clientes Satisfeitos</span>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-circle">
+          <span class="stat-number" data-count="21">0</span>
+        </div>
+        <span class="stat-label">Prestadores Ativos</span>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-circle">
+          <span class="stat-number" data-count="98">0</span>
+          <span class="percent-symbol">%</span>
+        </div>
+        <span class="stat-label">Avaliação Positiva</span>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-circle">
+          <span class="stat-number" data-count="24">0</span>
+          <span class="hour-symbol">h</span>
+        </div>
+        <span class="stat-label">Horas de Resposta</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features-section">
+    <div class="section-header">
+      <h2>Por que escolher a IJH Investimentos?</h2>
+      <p>Conectamos você aos melhores profissionais com segurança e praticidade</p>
+    </div>
+    
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Segurança Garantida</h3>
+        <p>Todos os prestadores são verificados e avaliados para sua tranquilidade</p>
+      </div>
+      
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-file-contract"></i>
+        </div>
+        <h3>Contrato Protegido</h3>
+        <p>Acordo formalizado dengan cláusulas que protegem ambas as partes</p>
+      </div>
+      
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-money-bill-wave"></i>
+        </div>
+        <h3>Sem Custos Ocultos</h3>
+        <p>Transparência total nos valores e condições de pagamento</p>
+      </div>
+      
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-star"></i>
+        </div>
+        <h3>Profissionais Avaliados</h3>
+        <p>Acesso a profissionais com avaliações reais de outros clientes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="servicos" class="services-section">
+    <div class="section-header">
+      <h2>Nossos Serviços</h2>
+  <p>Encontre profissionais para diversas áreas</p>
+    </div>
+    
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-image">
+          <img src="https://images.pexels.com/photos/209235/pexels-photo-209235.jpeg" alt="Reformas e Reparos">
+        </div>
+        <div class="service-content">
+          <h3>Reformas e Reparos</h3>
+          <p>Serviços completos de reforma e manutenção residencial</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Pintura residencial</li>
+            <li><i class="fas fa-check-circle"></i> Assentamento de pisos</li>
+            <li><i class="fas fa-check-circle"></i> Reparos hidráulicos</li>
+            <li><i class="fas fa-check-circle"></i> Instalações elétricas</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="service-card">
+        <div class="service-image">
+          <img src="https://images.pexels.com/photos/4107265/pexels-photo-4107265.jpeg" alt="Serviços Domésticos">
+        </div>
+        <div class="service-content">
+          <h3>Serviços Domésticos</h3>
+  <p>Profissionais para cuidar da sua casa</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Limpeza residencial</li>
+            <li><i class="fas fa-check-circle"></i> Jardineiro</li>
+            <li><i class="fas fa-check-circle"></i> Montagem de móveis</li>
+            <li><i class="fas fa-check-circle"></i> Dedetização</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="service-card">
+        <div class="service-image">
+          <img src="https://images.pexels.com/photos/5473298/pexels-photo-5473298.jpeg" alt="Tecnologia">
+        </div>
+        <div class="service-content">
+          <h3>Tecnologia</h3>
+          <p>Especialistas em soluções tecnológicas</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check-circle"></i> Instalação de redes</li>
+            <li><i class="fas fa-check-circle"></i> Manutenção de computadores</li>
+            <li><i class="fas fa-check-circle"></i> Suporte técnico</li>
+            <li><i class="fas fa-check-circle"></i> Instalação de câmaras</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS SECTION - MELHORADA -->
+  <section id="como-funciona" class="how-it-works">
+    <div class="section-header">
+      <h2>Como funciona</h2>
+      <p>Um processo simples em 4 passos</p>
+    </div>
+    
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-content">
+          <div class="step-number">1</div>
+          <div class="step-icon">
+            <i class="fas fa-clipboard-list"></i>
+          </div>
+          <h3>Descreva sua necessidade</h3>
+          <p>Informe que serviço precisa e quando</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <div class="step-content">
+          <div class="step-number">2</div>
+          <div class="step-icon">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <h3>Receba propostas</h3>
+          <p>Profissionais interessados entram em contacto</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <div class="step-content">
+          <div class="step-number">3</div>
+          <div class="step-icon">
+            <i class="fas fa-user-check"></i>
+          </div>
+          <h3>Escolha o melhor</h3>
+          <p>Compare perfis, avaliações e preços</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <div class="step-content">
+          <div class="step-number">4</div>
+          <div class="step-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>Contrate com segurança</h3>
+          <p>Feche o acordo com contrato garantido</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION - MELHORADA (SEM ASPAS) -->
+  <section class="testimonials-section">
+    <div class="section-header">
+      <h2>O que nossos clientes dizem</h2>
+      <p>Experiências reais de quem já usou nossa plataforma</p>
+    </div>
+    
+    <div class="testimonials-container">
+      <div class="swiper testimonials-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-text">
+                  Encontrei um excelente eletricista em menos de 24h. O serviço foi impecável e o preço justo.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="/Assets/Perfil dos comentarios/b4f10de9-6c8f-4394-9585-b8047392b31b.jpg" alt="Maria Silva">
+                  </div>
+                  <div class="author-info">
+                    <strong>Issac</strong>
+                    <span>Responsavel pela empresa</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-text">
+                  Finalmente uma plataforma onde me sinto seguro para contratar serviços. O contrato formal faz toda a diferença.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="/Assets/Perfil dos comentarios/7f3f2bd9-3009-4d8c-92a6-22bb73c17a38.jpg" alt="João Santos">
+                  </div>
+                  <div class="author-info">
+                    <strong>Figurante</strong>
+                    <span>Estagiario</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="swiper-slide">
+            <div class="testimonial-card featured">
+              <div class="testimonial-content">
+                <div class="testimonial-text">
+                  Como prestador, encontrei clientes qualificados e pagamentos garantidos. A plataforma facilitou meu trabalho e aumentou minha renda consideravelmente. Recomendo a todos os profissionais da área!
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="/Assets/Perfil dos comentarios/786a66e1-5b5b-4cd2-a932-8054988f74af.jpg" alt="Carlos Mendes">
+                  </div>
+                  <div class="author-info">
+                    <strong>Ruffas</strong>
+                    <span>Homem do banco de dados</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-text">
+                  Serviço excepcional! O pintor que encontrei através da IJH fez um trabalho incrível na minha casa. Superou todas as expectativas.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="/Assets/Perfil dos comentarios/476f2147-ea51-4bab-9a1a-cbbebb907bba.jpg" alt="Ana Costa">
+                  </div>
+                  <div class="author-info">
+                    <strong>Horacio Jr</strong>
+                    <span>homem do Designer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-content">
+                <div class="testimonial-text">
+                  Processo muito simples e eficiente. Em poucas horas já tinha várias propostas para o meu projeto de renovação.
+                </div>
+                <div class="testimonial-author">
+                  <div class="author-avatar">
+                    <img src="/Assets/Perfil dos comentarios/2c92b254-b17c-42b6-9ad3-4a2f47542186.jpg" alt="Pedro Almeida">
+                  </div>
+                  <div class="author-info">
+                    <strong>O grande Wuanark</strong>
+                    <span>O grande homem</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <h2>Pronto para encontrar o profissional ideal?</h2>
+      <p>Junte-se a milhares de clientes satisfeitos que já utilizaram nossos serviços</p>
+      <a class="btn btn-large btn-cta" href="#contato">
+        <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+        Solicitar Orçamento
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <img src="/Assets/Logo da IJH/Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+        </div>
+        <p>A IJH Investimentos conecta clientes a profissionais qualificados com segurança e transparência.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3 class="footer-heading">Links Rápidos</h3>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#planos">Planos & Taxas</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h3 class="footer-heading">Para Prestadores</h3>
+        <ul>
+          <li><a href="#prestador">Seja um Prestador</a></li>
+          <li><a href="#">Vantagens</a></li>
+          <li><a href="#">Como Funciona</a></li>
+          <li><a href="#">Depoimentos</a></li>
+          <li><a href="#">Dúvidas Frequentes</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h3 class="footer-heading">Contato</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 123, Lisboa</p>
+        <p><i class="fas fa-phone"></i> +351 123 456 789</p>
+        <p><i class="fas fa-envelope"></i> info@ijhinvestimentos.pt</p>
+        <p><i class="fas fa-clock"></i> Seg-Sex: 9h-18h | Sáb: 10h-14h</p>
+        <div class="professional-links">
+          <a href="#"><i class="fas fa-globe"></i> Site Corporativo</a>
+          <a href="#"><i class="fas fa-briefcase"></i> Portal do Prestador</a>
+          <a href="#"><i class="fas fa-user"></i> Área do Cliente</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      <p>© 2025 IJH Investimentos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+
+  
+</body>
+</html>
